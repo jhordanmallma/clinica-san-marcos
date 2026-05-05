@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clínica San Marcos</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav>
+    <div class="nav-container">
+      <div class="logo">🏥 Clínica San Marcos</div>
+      <ul>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#precios">Precios</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Tu salud es nuestra prioridad</h1>
+      <p>Atención médica de calidad para toda la familia en Miraflores, Lima</p>
+      <a href="#contacto" class="btn-primary">Agendar cita</a>
+    </div>
+  </section>
+
+  <section id="servicios" class="servicios">
+    <div class="container">
+      <h2>Nuestros servicios</h2>
+      <div class="grid">
+        <div class="card">
+          <div class="icon">👨‍⚕️</div>
+          <h3>Medicina general</h3>
+          <p>Consultas, diagnósticos y seguimiento para adultos y mayores.</p>
+        </div>
+        <div class="card">
+          <div class="icon">👶</div>
+          <h3>Pediatría</h3>
+          <p>Atención especializada para niños desde recién nacidos.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🫀</div>
+          <h3>Cardiología</h3>
+          <p>Evaluación y tratamiento de enfermedades del corazón.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🌿</div>
+          <h3>Nutrición</h3>
+          <p>Planes alimenticios personalizados para tu bienestar.</p>
+        </div>
+        <div class="card">
+          <div class="icon">👩‍⚕️</div>
+          <h3>Ginecología</h3>
+          <p>Cuidado integral de la salud femenina.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🔬</div>
+          <h3>Laboratorio</h3>
+          <p>Análisis clínicos con resultados en el mismo día.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="precios" class="precios">
+    <div class="container">
+      <h2>Precios de consulta</h2>
+      <div class="tabla-precios">
+        <div class="precio-item">
+          <span>Medicina general</span>
+          <span class="precio">S/ 80</span>
+        </div>
+        <div class="precio-item">
+          <span>Pediatría</span>
+          <span class="precio">S/ 90</span>
+        </div>
+        <div class="precio-item">
+          <span>Ginecología</span>
+          <span class="precio">S/ 100</span>
+        </div>
+        <div class="precio-item">
+          <span>Cardiología</span>
+          <span class="precio">S/ 120</span>
+        </div>
+        <div class="precio-item">
+          <span>Nutrición</span>
+          <span class="precio">S/ 70</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="contacto">
+    <div class="container">
+      <h2>Contáctanos</h2>
+      <div class="contacto-grid">
+        <div class="contacto-info">
+          <p>📍 Av. Arequipa 1234, Miraflores, Lima</p>
+          <p>📞 01-234-5678</p>
+          <p>🕐 Lun - Vie: 8am - 8pm | Sáb: 9am - 2pm</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Clínica San Marcos. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- Chatbot -->
+  <div class="chat-bubble" onclick="toggleChat()">💬</div>
+
+  <div class="chat-window" id="chatWindow">
+    <div class="chat-header">
+      <span>Asistente virtual</span>
+      <button onclick="toggleChat()">✕</button>
+    </div>
+    <div class="chat-messages" id="chatMessages">
+      <div class="mensaje bot">¡Hola! Soy el asistente de Clínica San Marcos. ¿En qué puedo ayudarte?</div>
+    </div>
+    <div class="chat-input">
+      <input type="text" id="inputMensaje" placeholder="Escribe tu pregunta..." onkeypress="handleKey(event)">
+      <button onclick="enviarMensaje()">Enviar</button>
+    </div>
+  </div>
+
+  <script src="js/chat.js"></script>
+</body>
+</html>
